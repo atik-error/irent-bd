@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>iRent BD - Premium iPhone Rental</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f0f0f;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .hover-card {
+      transition: all 0.35s ease;
+    }
+
+    .hover-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .gradient-text {
+      background: linear-gradient(to right, #ffffff, #bfbfbf);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+
+<body class="text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-black/70 backdrop-blur-lg border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <h1 class="text-2xl font-bold tracking-wide">
+        iRent <span class="text-gray-400">BD</span>
+      </h1>
+
+      <div class="hidden md:flex items-center gap-8 text-sm">
+        <a href="#models" class="hover:text-gray-300 transition">Models</a>
+        <a href="#pricing" class="hover:text-gray-300 transition">Pricing</a>
+        <a href="#features" class="hover:text-gray-300 transition">Why Us</a>
+        <a href="#reviews" class="hover:text-gray-300 transition">Reviews</a>
+        <a href="#booking" class="hover:text-gray-300 transition">Book</a>
+      </div>
+
+      <a href="#booking"
+        class="bg-white text-black px-5 py-2 rounded-full font-semibold hover:bg-gray-200 transition">
+        Rent Now
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center relative overflow-hidden pt-28">
+    <div class="absolute inset-0 bg-gradient-to-b from-black via-gray-900 to-black"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <p class="uppercase tracking-[4px] text-gray-400 mb-4 text-sm">
+          Premium iPhone Rental Service
+        </p>
+
+        <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6 gradient-text">
+          Rent Premium iPhones in Bangladesh
+        </h1>
+
+        <p class="text-gray-300 text-lg leading-relaxed mb-8 max-w-xl">
+          Affordable daily, weekly, and monthly iPhone rentals for business,
+          travel, events, creators, and personal use across Bangladesh.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="#booking"
+            class="bg-white text-black px-7 py-4 rounded-full font-semibold hover:bg-gray-200 transition">
+            Rent Now
+          </a>
+
+          <a href="#models"
+            class="border border-white/20 px-7 py-4 rounded-full hover:bg-white hover:text-black transition">
+            Explore Models
+          </a>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <img
+          src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=1200&auto=format&fit=crop"
+          alt="iPhone"
+          class="w-full max-w-lg drop-shadow-[0_20px_80px_rgba(255,255,255,0.2)] animate-pulse rounded-[40px]"
+        />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Featured Models -->
+  <section id="models" class="py-24 bg-white text-black">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Featured iPhones
+        </h2>
+        <p class="text-gray-600 text-lg">
+          Latest premium Apple devices available for rent
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Card -->
+        <div class="bg-gray-100 rounded-3xl p-6 hover-card shadow-lg">
+          <img
+            src="https://images.unsplash.com/photo-1700056226045-b75f9f2cb95f?q=80&w=1200&auto=format&fit=crop"
+            class="rounded-2xl mb-6 w-full h-72 object-cover"
+            alt=""
+          />
+
+          <h3 class="text-2xl font-bold mb-2">iPhone 15 Pro Max</h3>
+          <p class="text-gray-600 mb-6">
+            Titanium body, A17 Pro chip, Pro camera system.
+          </p>
+
+          <button class="bg-black text-white px-5 py-3 rounded-full hover:bg-gray-800 transition w-full">
+            Rent Now
+          </button>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-gray-100 rounded-3xl p-6 hover-card shadow-lg">
+          <img
+            src="https://images.unsplash.com/photo-1663499482523-2f6f03b1b0db?q=80&w=1200&auto=format&fit=crop"
+            class="rounded-2xl mb-6 w-full h-72 object-cover"
+            alt=""
+          />
+
+          <h3 class="text-2xl font-bold mb-2">iPhone 14 Pro</h3>
+          <p class="text-gray-600 mb-6">
+            Dynamic Island, cinematic camera, smooth performance.
+          </p>
+
+          <button class="bg-black text-white px-5 py-3 rounded-full hover:bg-gray-800 transition w-full">
+            Rent Now
+          </button>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-gray-100 rounded-3xl p-6 hover-card shadow-lg">
+          <img
+            src="https://images.unsplash.com/photo-1632661674596-df8be070a5c5?q=80&w=1200&auto=format&fit=crop"
+            class="rounded-2xl mb-6 w-full h-72 object-cover"
+            alt=""
+          />
+
+          <h3 class="text-2xl font-bold mb-2">iPhone 13</h3>
+          <p class="text-gray-600 mb-6">
+            Powerful everyday performance with premium design.
+          </p>
+
+          <button class="bg-black text-white px-5 py-3 rounded-full hover:bg-gray-800 transition w-full">
+            Rent Now
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-24 bg-black">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Rental Pricing
+        </h2>
+
+        <p class="text-gray-400 text-lg">
+          Flexible plans for every need
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Pricing Card -->
+        <div class="glass rounded-3xl p-8 hover-card">
+          <h3 class="text-2xl font-bold mb-4">Daily</h3>
+          <p class="text-5xl font-bold mb-6">৳2,500</p>
+
+          <ul class="space-y-4 text-gray-300 mb-8">
+            <li>✔ 24 Hours Rental</li>
+            <li>✔ Premium Support</li>
+            <li>✔ Charger Included</li>
+          </ul>
+
+          <button class="w-full bg-white text-black py-3 rounded-full font-semibold hover:bg-gray-200 transition">
+            Choose Plan
+          </button>
+        </div>
+
+        <!-- Pricing Card -->
+        <div class="bg-white text-black rounded-3xl p-8 hover-card scale-105 shadow-2xl">
+          <h3 class="text-2xl font-bold mb-4">Weekly</h3>
+          <p class="text-5xl font-bold mb-6">৳14,000</p>
+
+          <ul class="space-y-4 text-gray-700 mb-8">
+            <li>✔ 7 Days Rental</li>
+            <li>✔ Fast Replacement</li>
+            <li>✔ Priority Support</li>
+          </ul>
+
+          <button class="w-full bg-black text-white py-3 rounded-full font-semibold hover:bg-gray-800 transition">
+            Most Popular
+          </button>
+        </div>
+
+        <!-- Pricing Card -->
+        <div class="glass rounded-3xl p-8 hover-card">
+          <h3 class="text-2xl font-bold mb-4">Monthly</h3>
+          <p class="text-5xl font-bold mb-6">৳45,000</p>
+
+          <ul class="space-y-4 text-gray-300 mb-8">
+            <li>✔ 30 Days Rental</li>
+            <li>✔ Best Value</li>
+            <li>✔ Flexible Upgrade</li>
+          </ul>
+
+          <button class="w-full bg-white text-black py-3 rounded-full font-semibold hover:bg-gray-200 transition">
+            Choose Plan
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-24 bg-white text-black">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Why Choose Us
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-8">
+
+        <div class="bg-gray-100 rounded-3xl p-8 text-center hover-card">
+          <i class="fa-brands fa-apple text-4xl mb-5"></i>
+          <h3 class="font-bold text-xl mb-3">Original iPhones</h3>
+          <p class="text-gray-600">
+            100% authentic Apple devices with premium quality.
+          </p>
+        </div>
+
+        <div class="bg-gray-100 rounded-3xl p-8 text-center hover-card">
+          <i class="fa-solid fa-truck-fast text-4xl mb-5"></i>
+          <h3 class="font-bold text-xl mb-3">Fast Delivery</h3>
+          <p class="text-gray-600">
+            Same-day delivery available inside Dhaka city.
+          </p>
+        </div>
+
+        <div class="bg-gray-100 rounded-3xl p-8 text-center hover-card">
+          <i class="fa-solid fa-shield-halved text-4xl mb-5"></i>
+          <h3 class="font-bold text-xl mb-3">Secure Booking</h3>
+          <p class="text-gray-600">
+            Safe and trusted booking process with verification.
+          </p>
+        </div>
+
+        <div class="bg-gray-100 rounded-3xl p-8 text-center hover-card">
+          <i class="fa-solid fa-calendar-check text-4xl mb-5"></i>
+          <h3 class="font-bold text-xl mb-3">Flexible Plans</h3>
+          <p class="text-gray-600">
+            Rent daily, weekly, or monthly as needed.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section id="booking" class="py-24 bg-black">
+    <div class="max-w-4xl mx-auto px-6">
+
+      <div class="text-center mb-14">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Book Your iPhone
+        </h2>
+
+        <p class="text-gray-400">
+          Fill in the form and our team will contact you quickly.
+        </p>
+      </div>
+
+      <form class="glass rounded-3xl p-8 space-y-6">
+
+        <div>
+          <label class="block mb-2 text-sm text-gray-300">
+            Full Name
+          </label>
+
+          <input
+            type="text"
+            placeholder="Enter your name"
+            class="w-full bg-black/40 border border-white/10 rounded-2xl px-5 py-4 outline-none focus:border-white"
+          />
+        </div>
+
+        <div>
+          <label class="block mb-2 text-sm text-gray-300">
+            Phone Number
+          </label>
+
+          <input
+            type="text"
+            placeholder="+8801XXXXXXXXX"
+            class="w-full bg-black/40 border border-white/10 rounded-2xl px-5 py-4 outline-none focus:border-white"
+          />
+        </div>
+
+        <div>
+          <label class="block mb-2 text-sm text-gray-300">
+            iPhone Model
+          </label>
+
+          <select
+            class="w-full bg-black/40 border border-white/10 rounded-2xl px-5 py-4 outline-none focus:border-white"
+          >
+            <option class="text-black">iPhone 15 Pro Max</option>
+            <option class="text-black">iPhone 14 Pro</option>
+            <option class="text-black">iPhone 13</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block mb-2 text-sm text-gray-300">
+            Rental Duration
+          </label>
+
+          <select
+            class="w-full bg-black/40 border border-white/10 rounded-2xl px-5 py-4 outline-none focus:border-white"
+          >
+            <option class="text-black">Daily</option>
+            <option class="text-black">Weekly</option>
+            <option class="text-black">Monthly</option>
+          </select>
+        </div>
+
+        <button
+          type="submit"
+          class="w-full bg-white text-black py-4 rounded-2xl font-bold hover:bg-gray-200 transition">
+          Submit Booking
+        </button>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="reviews" class="py-24 bg-white text-black">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Customer Reviews
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div class="bg-gray-100 rounded-3xl p-8 hover-card">
+          <p class="text-gray-700 mb-6">
+            “Amazing service. I rented an iPhone 15 Pro Max for a content shoot
+            in Dhaka and the experience was smooth.”
+          </p>
+
+          <div>
+            <h4 class="font-bold">Rahim Ahmed</h4>
+            <p class="text-sm text-gray-500">Dhaka</p>
+          </div>
+        </div>
+
+        <div class="bg-gray-100 rounded-3xl p-8 hover-card">
+          <p class="text-gray-700 mb-6">
+            “Fast delivery and original device quality. Perfect for travelers
+            and freelancers.”
+          </p>
+
+          <div>
+            <h4 class="font-bold">Nusrat Jahan</h4>
+            <p class="text-sm text-gray-500">Chattogram</p>
+          </div>
+        </div>
+
+        <div class="bg-gray-100 rounded-3xl p-8 hover-card">
+          <p class="text-gray-700 mb-6">
+            “Affordable monthly rental plan with excellent customer support.”
+          </p>
+
+          <div>
+            <h4 class="font-bold">Sabbir Hasan</h4>
+            <p class="text-sm text-gray-500">Sylhet</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black border-t border-white/10 py-10">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <div>
+          <h2 class="text-3xl font-bold mb-4">
+            iRent BD
+          </h2>
+
+          <p class="text-gray-400 leading-relaxed">
+            Premium iPhone rental service in Bangladesh with fast delivery,
+            secure booking, and flexible rental plans.
+          </p>
+        </div>
+
+        <div class="md:text-right">
+          <p class="text-gray-300 mb-2">
+            Dhaka, Bangladesh
+          </p>
+
+          <p class="text-gray-300 mb-2">
+            +880 1700-000000
+          </p>
+
+          <p class="text-gray-300 mb-5">
+            support@irentbd.com
+          </p>
+
+          <div class="flex md:justify-end gap-4 text-xl">
+            <a href="#" class="hover:text-gray-400 transition">
+              <i class="fab fa-facebook"></i>
+            </a>
+
+            <a href="#" class="hover:text-gray-400 transition">
+              <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="#" class="hover:text-gray-400 transition">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="border-t border-white/10 mt-10 pt-6 text-center text-gray-500 text-sm">
+        © 2026 iRent BD. All Rights Reserved.
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    const form = document.querySelector("form");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      alert("Booking submitted successfully!");
+    });
+  </script>
+
+</body>
+</html>
